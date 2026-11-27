@@ -1,0 +1,32 @@
+CMP100-210 HiveOS Unlocker — NOTICE
+===================================
+
+Copyright (C) 2026 — port and HiveOS integration.
+
+License map (per-file SPDX headers are authoritative):
+
+  * Unlock core — install-hiveos.sh, scripts/cmp100-tensor-unlock-hiveos,
+    src/gv100_nouveau_acr_hook.c, src/Makefile,
+    tools/build_payloads.py, tools/tensor-status.py,
+    systemd/cmp100-tensor-unlock-hiveos.service:
+        GPL-2.0-only  (see LICENSE)
+    Adapted from the upstream flow of
+    https://github.com/Brazzo978/CmpUnlocker-100-210 (GPL-2.0-only).
+
+  * tools/hbm_mclk_switch.py (optional HBM memory-clock feature):
+        PolyForm Noncommercial License 1.0.0
+        (see LICENSE-POLYFORM-NC.txt)
+        Copyright (C) 2026 duggasco — https://github.com/duggasco/CMP100-210
+        Pinned upstream SHA-256:
+        72f235dbf8e83e8b8710b4c33592888d2040ef9490ab33e4546fb2747dfa4ebf
+        This component is OPTIONAL. The Tensor unlock works without it.
+        If you cannot comply with noncommercial terms, delete this file and
+        do not set CMP100_MEM_NDIV; the GPL-2.0 core is unaffected.
+
+  * NVIDIA GV100 firmware blobs (fetched at install time, not shipped here):
+        distributed under the NVIDIA license that governs linux-firmware's
+        nvidia/gv100 subtree. This project pins them by SHA-256 and does
+        not redistribute them.
+
+No warranty. The unlock is volatile and fail-closed by design, but you run
+it on your own hardware at your own risk.
